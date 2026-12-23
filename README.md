@@ -6,6 +6,10 @@ Go and TinyGo Laser Power Meter firmware and application
 
 golpm is a complete solution for measuring laser/light power using a calorimetric approach. The system consists of firmware running on a Seeed XIAO SAMD21 microcontroller and a desktop application built with Fyne GUI framework.
 
+## Articles
+
+- [Adventures in Color Science: Building a DIY Calorimetric Laser Power Meter](https://itohi.com/colorimetry/laser-power-meter/)
+
 ## Hardware Description
 
 The laser power meter uses a calorimetric design with two thermally isolated 2g copper plates:
